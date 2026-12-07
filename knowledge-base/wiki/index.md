@@ -6,7 +6,7 @@ and Dream Sequence. Read this first when looking for anything.
 
 Format: `- [[page-name]]: one-line summary · updated YYYY-MM-DD · N sources`
 
-*Pages: 0 · Sources ingested: 0 · Last updated: 2026-11-30*
+*Pages: 0 · Sources ingested: 0 · Last updated: 2026-12-07*
 
 ---
 
@@ -65,3 +65,4 @@ _(nothing yet)_
 ## Outputs (finished deliverables in `outputs/`)
 - `outputs/2026-11-23-dream-report.md`: weekly Dream Sequence report (nothing new, nothing to fix)
 - `outputs/2026-11-30-dream-report.md`: weekly Dream Sequence report (still empty, nothing to fix)
+- `outputs/2026-12-07-dream-report.md`: weekly Dream Sequence report (third empty week, nothing to fix)

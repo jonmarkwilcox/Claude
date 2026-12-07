@@ -16,3 +16,6 @@ Last 5 entries: `grep "^## \[" knowledge-base/wiki/log.md | tail -5`
 
 ## [2026-11-30] dream - 0 ingested, 0 fixes, 0 flags
 - Nothing new and nothing needed fixing; brain still empty. Report: `outputs/2026-11-30-dream-report.md`.
+
+## [2026-12-07] dream - 0 ingested, 0 fixes, 0 flags
+- Nothing new and nothing needed fixing; brain still empty. Report: `outputs/2026-12-07-dream-report.md`.
